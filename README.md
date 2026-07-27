@@ -11,7 +11,7 @@ Two notebooks:
 
 ---
 
-## RegimeShift (`Advanced Project/regime_shift.ipynb`)
+## RegimeShift (`Advanced Project/regime_shift_bug_free.ipynb`)
 
 HMM detects Bull/Bear/Crisis, rebalances NIFTYBEES + GOLDBEES + LTGILTBEES.
 
